@@ -13,6 +13,7 @@
 
 * `output_t score(const input_t &in)`，计算一个小车的得分。
 * `input_t combine(const input_t &in1, const input_t &in2)`，输入两个小车，生成一个新的小车。
+* `input_t initial()`，生成一个全新的小车。
 * `input_t mutate(const input_t &in)`，变异一个小车。
 
 ## 提供给client的接口
